@@ -18,3 +18,11 @@ The TypeCobolBuild project is available as a [zip download](https://github.com/T
 git clone https://github.com/TypeCobolTeam/TypeCobolBuild.git
 </pre>
 
+### Prerequisites
+
+You will also need the following prerequisites:
+
+- Download the RTC SDK [◦RTC-Client-plainJavaLib-5.0.2](https://jazz.net/downloads/rational-team-concert/releases/5.0.2?p=allDownloads).
+- Inzip the content of the RTC-Client-plainJavaLib-5.0.2.zip file somewhere, and copy all files of the resulting directory RTC-Client-plainJavaLib-5.0.2 in your local clone repository exactly in the directory TypeCobolBuild/JTCB/rtc_libs. The result should looks like the following screenshot.
+
+
