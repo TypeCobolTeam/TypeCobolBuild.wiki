@@ -33,7 +33,9 @@ You will also need the following prerequisites:
 - Set your environment variable JAVA_HOME to the JDK install directory (for example: set JAVA_HOME=C:\Program Files (x86)\Java\jdk1.7.0_80).
 
 **Maven**
+- The project JTCB is buildable using Maven. We use [Maven (version 3.3.9)](https://maven.apache.org/)
 
 **Gradle**
+- The project JTCB is buildable using Gradle. We use Gradle (version 2.14)](https://gradle.org/)
 
 
