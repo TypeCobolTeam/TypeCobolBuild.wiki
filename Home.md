@@ -36,6 +36,6 @@ You will also need the following prerequisites:
 - The project JTCB is buildable using Maven. We use [Maven (version 3.3.9)](https://maven.apache.org/)
 
 **Gradle**
-- The project JTCB is buildable using Gradle. We use Gradle (version 2.14)](https://gradle.org/)
+- The project JTCB is buildable using Gradle. We use [Gradle (version 2.14)](https://gradle.org/)
 
 
