@@ -34,19 +34,29 @@ You will also need the following prerequisites:
 
 **Maven**
 - The project JTCB is buildable using Maven. We use [Maven (version 3.3.9)](https://maven.apache.org/)
+- Add in in your **Path** environment variable the Gradle binary directory (_example: C:\Program Files\apache-maven-3.3.9\bin_).
 
 **Gradle**
 - The project JTCB is buildable using Gradle. We use [Gradle (version 2.14)](https://gradle.org/)
+- Add in in your **Path** environment variable the Maven binary directory (_example: C:\Program Files\gradle-2.14\bin_).
 
 ### Building JTCB
 JTCB can be build using [Maven](https://maven.apache.org/) or [Gradle](https://gradle.org/).
 
 **Building with Maven**
+
 The main prerequisite with building using Maven is to store RTC Plain Java Libraries in the Maven local repository on your machine. So the first time that you build the project you must execute the following command in the JTCB directory.
 
-* TypeCobolBuild\JTCB\RepoRTC.bat
+_* TypeCobolBuild\JTCB\RepoRTC.bat_
+
+You use the following Maven command to respectively: compile, produce a full jar package and produce a full jar package without running tests.
+
+* mvn compile
+* mvn package
+* mvn package -DskipTests
 
 
+To produce a full
 **Building with Gradle**
 
 
