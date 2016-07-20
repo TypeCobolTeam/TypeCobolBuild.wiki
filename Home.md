@@ -1,6 +1,6 @@
 Welcome to the TypeCobolBuild wiki!
 
-TypeCobolBuild is the TypeCobol build currently based on RTC. The project aims to provide a tool for compiling projects using the parser/generator [TypeCobol](https://github.com/TypeCobolTeam/TypeCobol). 
+TypeCobolBuild is the TypeCobol build currently based on RTC [(Rational Team Concert)] (https://jazz.net/downloads/rational-team-concert/releases/5.0.2). The project aims to provide a tool for compiling projects using the parser/generator [TypeCobol](https://github.com/TypeCobolTeam/TypeCobol). 
 
 The TypeCobolBuild project consists of:
 
