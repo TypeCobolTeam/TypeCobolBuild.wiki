@@ -22,8 +22,18 @@ git clone https://github.com/TypeCobolTeam/TypeCobolBuild.git
 
 You will also need the following prerequisites:
 
+**RTC Plain Java Librairies**
 - Download the RTC SDK [RTC-Client-plainJavaLib-5.0.2](https://jazz.net/downloads/rational-team-concert/releases/5.0.2?p=allDownloads).
-- Inzip the content of the RTC-Client-plainJavaLib-5.0.2.zip file somewhere, and copy all files of the resulting directory RTC-Client-plainJavaLib-5.0.2 in your local clone repository exactly in the directory TypeCobolBuild/JTCB/rtc_libs. The result should looks like the following screenshot.
+- Unzip the content of the RTC-Client-plainJavaLib-5.0.2.zip file somewhere, and copy all files of the resulting directory RTC-Client-plainJavaLib-5.0.2 in your local clone repository exactly in the directory TypeCobolBuild/JTCB/rtc_libs. The result should looks like the following screenshot.
 
 ![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/TypeCobolBuild/images/rtc_libs.png)
+
+**JDK 1.7**
+- Download and install the Java [JDK 1.7](http://www.oracle.com/technetwork/java/javase/overview/index.html) or later.
+- Set your environment variable JAVA_HOME to the JDK install directory (for example: set JAVA_HOME=C:\Program Files (x86)\Java\jdk1.7.0_80).
+
+**Maven**
+
+**Gradle**
+
 
