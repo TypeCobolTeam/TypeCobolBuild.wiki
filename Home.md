@@ -30,12 +30,24 @@ You will also need the following prerequisites:
 
 **JDK 1.7**
 - Download and install the Java [JDK 1.7](http://www.oracle.com/technetwork/java/javase/overview/index.html) or later.
-- Set your environment variable JAVA_HOME to the JDK install directory (for example: set JAVA_HOME=C:\Program Files (x86)\Java\jdk1.7.0_80).
+- Set your environment variable JAVA_HOME to the JDK install directory (_for example: set JAVA_HOME=C:\Program Files (x86)\Java\jdk1.7.0_80_).
 
 **Maven**
 - The project JTCB is buildable using Maven. We use [Maven (version 3.3.9)](https://maven.apache.org/)
 
 **Gradle**
 - The project JTCB is buildable using Gradle. We use [Gradle (version 2.14)](https://gradle.org/)
+
+### Building JTCB
+JTCB can be build using [Maven](https://maven.apache.org/) or [Gradle](https://gradle.org/).
+
+**Building with Maven**
+The main prerequisite with building using Maven is to store RTC Plain Java Libraries in the Maven local repository on your machine. So the first time that you build the project you must execute the following command in the JTCB directory.
+
+* TypeCobolBuild\JTCB\RepoRTC.bat
+
+
+**Building with Gradle**
+
 
 
