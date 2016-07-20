@@ -1,4 +1,11 @@
 Welcome to the TypeCobolBuild wiki!
 
-TypeCobolBuild is the TypeCobol build currently based on RTC.
+TypeCobolBuild is the TypeCobol build currently based on RTC. The project aims to provide a tool for compiling projects using the parser/generator [TypeCobol](https://github.com/TypeCobolTeam/TypeCobol). 
+
+The TypeCobolBuild project consists of:
+
+- **JTCB** is the main java project, it uses the [RTC-SDK](https://jazz.net/downloads/rational-team-concert/releases/5.0.2) (Rational Team Concert) to access files located on RTC Streams.
+- **TCB** is DLL (Dynamic Link Library) written using [C++/CLI](https://en.wikipedia.org/wiki/C%2B%2B/CLI) programming language which implements the interoperability between the Java SDK and the .Net Framewok.
+- **TypeCobolBuilder** is the Build Engine implementation directly in relation with [TypeCobol](https://github.com/TypeCobolTeam/TypeCobol) infrastructure and written using [C#](https://fr.wikipedia.org/wiki/C_sharp) programming language.
+
 
