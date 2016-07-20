@@ -49,15 +49,22 @@ The main prerequisite with building using Maven is to store RTC Plain Java Libra
 
 _* TypeCobolBuild\JTCB\RepoRTC.bat_
 
-You use the following Maven command to respectively: compile, produce a full jar package and produce a full jar package without running tests.
+You use the following Maven commands to respectively: compile, produce a full jar package and produce a full jar package without running tests.
 
 * mvn compile
 * mvn package
 * mvn package -DskipTests
 
-
-To produce a full
 **Building with Gradle**
+
+With Gradle there is no prerequisite, it is possible to simply specify a directory of custom RTC jar libraries to includes in the project.
+So in th JTCB directory you use the following Gradle commands to respectively: compile, produce a full jar package.
+
+* gradle build
+* gradle dist
+
+
+
 
 
 
