@@ -91,12 +91,12 @@ For building a distribution, the following stages must be followed.
 
 2. To execute JTCB for generating a COBOL file from a TypeCobol use the following command line.
 
-* java -jar JTCB.jar -i=_<type_cobol_input_file>_ -o=_<cobol_output_file>_ -r _<rtc_url_repository>_ -t _<rtc_target_stream_name>_ -C _<rtc_source_component_name>_ -s _<rtc_source_workspace_or_stream_name>_
+* java -jar JTCB.jar -i=_type_cobol_input_file_ -o=_cobol_output_file_ -r _rtc_url_repository_ -t _rtc_target_stream_name_ -C _rtc_source_component_name_ -s _rtc_source_workspace_or_stream_name_
 
 with:
 
-_<type_cobol_input_file>_ : full path of the TypeCobol input file
-_<cobol_output_file>_ : the full path of the Cobol output file
-_<cobol_output_file>_ : An RTC URL repository (like : )
+_type_cobol_input_file_ : full path of the TypeCobol input file
+_cobol_output_file_ : the full path of the Cobol output file
+_cobol_output_file_ : An RTC URL repository (like : )
 
 
