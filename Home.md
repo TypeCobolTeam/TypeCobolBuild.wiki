@@ -22,8 +22,57 @@ git clone https://github.com/TypeCobolTeam/TypeCobolBuild.git
 
 You will also need the following prerequisites:
 
-- Download the RTC SDK [◦RTC-Client-plainJavaLib-5.0.2](https://jazz.net/downloads/rational-team-concert/releases/5.0.2?p=allDownloads).
-- Inzip the content of the RTC-Client-plainJavaLib-5.0.2.zip file somewhere, and copy all files of the resulting directory RTC-Client-plainJavaLib-5.0.2 in your local clone repository exactly in the directory TypeCobolBuild/JTCB/rtc_libs. The result should looks like the following screenshot.
+**RTC Plain Java Librairies**
+- Download the RTC SDK [RTC-Client-plainJavaLib-5.0.2](https://jazz.net/downloads/rational-team-concert/releases/5.0.2?p=allDownloads).
+- Unzip the content of the RTC-Client-plainJavaLib-5.0.2.zip file somewhere, and copy all files of the resulting directory RTC-Client-plainJavaLib-5.0.2 in your local clone repository exactly in the directory TypeCobolBuild/JTCB/rtc_libs. The result should looks like the following screenshot.
 
 ![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/TypeCobolBuild/images/rtc_libs.png)
+
+**JDK 1.7**
+- Download and install the Java [JDK 1.7](http://www.oracle.com/technetwork/java/javase/overview/index.html) or later.
+- Set your environment variable JAVA_HOME to the JDK install directory (_for example: set JAVA_HOME=C:\Program Files (x86)\Java\jdk1.7.0_80_).
+
+**Maven**
+- The project JTCB is buildable using Maven. We use [Maven (version 3.3.9)](https://maven.apache.org/)
+- Add in in your **Path** environment variable the Gradle binary directory (_example: C:\Program Files\apache-maven-3.3.9\bin_).
+
+**Gradle**
+- The project JTCB is buildable using Gradle. We use [Gradle (version 2.14)](https://gradle.org/)
+- Add in in your **Path** environment variable the Maven binary directory (_example: C:\Program Files\gradle-2.14\bin_).
+
+### Building JTCB
+JTCB can be build using [Maven](https://maven.apache.org/) or [Gradle](https://gradle.org/).
+
+**Building with Maven**
+
+The main prerequisite with building using Maven is to store RTC Plain Java Libraries in the Maven local repository on your machine. So the first time that you build the project you must execute the following command in the JTCB directory.
+
+_* TypeCobolBuild\JTCB\RepoRTC.bat_
+
+You use the following Maven commands to respectively: compile, produce a full jar package and produce a full jar package without running tests.
+
+* mvn compile
+* mvn package
+* mvn package -DskipTests
+
+**Building with Gradle**
+
+With Gradle there is no prerequisite, it is possible to simply specify a directory of custom RTC jar libraries to includes in the project.
+So in th JTCB directory you use the following Gradle commands to respectively: compile, produce a full jar package.
+
+* gradle build
+* gradle dist
+
+### Building TCB and TypeCobolBuilder
+
+Both TCB and TypeCobolBuilder are build into one VisualStudio 2015 Solution _TypeCobolBuilder.sln_ located in the directory _TypeCobolBuild\TypeCobolBuilder_ of your local clone directory.
+The solution target various configurations(Release, Debug) and various platforms(x86/Win32 and x64). 
+So it is recommanded to build all configurations for all Platforms, as JTCB will match the best Platform for the JDK installed on your machine.
+
+![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/TypeCobolBuild/images/vs_tcb_solutions.png)
+
+
+
+
+
 
