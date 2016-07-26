@@ -75,9 +75,28 @@ So it is recommanded to build all configurations for all Platforms, as JTCB will
 
 For building a distribution, the following stages must be followed.
 1. Build the entire TypeCobolBuilder solution
+
 2. Goto to the directory  _TypeCobolBuild\JTCB_
+
 3. Run the DOS batch command file Build.bat depending of the the build tool of your choice (Maven or Gradle) execute the following command line.
-* Build maven
-* Build gradle
-4. This steps abov will create a _dist_ directory which contains a JTCB-1.0.jar file with a TCB directory
+
+**  Build maven
+**  Build gradle
+
+4. This steps above will create a _dist_ directory which contains a JTCB-1.0.jar file with a TCB directory.
+
+### Running JTCB
+
+1. First JTCB needs a connection to a RTC repository.
+
+2. To execute JTCB for generating a COBOL file from a TypeCobol use the following command line.
+
+* java -jar JTCB.jar -i=_<type_cobol_input_file>_ -o=_<cobol_output_file>_ -r _<rtc_url_repository>_ -t _<rtc_target_stream_name>_ -C _<rtc_source_component_name>_ -s _<rtc_source_workspace_or_stream_name>_
+
+with:
+
+_<type_cobol_input_file>_ : full path of the TypeCobol input file
+_<cobol_output_file>_ : the full path of the Cobol output file
+_<cobol_output_file>_ : An RTC URL repository (like : )
+
 
