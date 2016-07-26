@@ -71,8 +71,13 @@ So it is recommanded to build all configurations for all Platforms, as JTCB will
 
 ![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/TypeCobolBuild/images/vs_tcb_solutions.png)
 
+### Building a distribution
 
-
-
-
+For building a distribution, the following stages must be followed.
+1. Build the entire TypeCobolBuilder solution
+2. Goto to the directory  _TypeCobolBuild\JTCB_
+3. Run the DOS batch command file Build.bat depending of the the build tool of your choice (Maven or Gradle) execute the following command line.
+* Build maven
+* Build gradle
+4. This steps abov will create a _dist_ directory which contains a JTCB-1.0.jar file with a TCB directory
 
