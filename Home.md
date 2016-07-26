@@ -81,6 +81,7 @@ For building a distribution, the following stages must be followed.
 3. Run the DOS batch command file Build.bat depending of the the build tool of your choice (Maven or Gradle) execute the following command line.
 
 **  Build maven
+
 **  Build gradle
 
 4. This steps above will create a _dist_ directory which contains a JTCB-1.0.jar file with a TCB directory.
@@ -96,7 +97,9 @@ For building a distribution, the following stages must be followed.
 with:
 
 _type_cobol_input_file_ : full path of the TypeCobol input file
+
 _cobol_output_file_ : the full path of the Cobol output file
-_cobol_output_file_ : An RTC URL repository (like : )
+
+_cobol_output_file_ : An RTC URL repository (like : _https://hub.jazz.net/ccm30_)
 
 
