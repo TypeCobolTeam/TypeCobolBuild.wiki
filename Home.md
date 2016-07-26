@@ -94,12 +94,18 @@ For building a distribution, the following stages must be followed.
 
 * java -jar JTCB.jar -i=_type_cobol_input_file_ -o=_cobol_output_file_ -r _rtc_url_repository_ -t _rtc_target_stream_name_ -C _rtc_source_component_name_ -s _rtc_source_workspace_or_stream_name_
 
-with:
+**with:**
 
 _type_cobol_input_file_ : full path of the TypeCobol input file
 
 _cobol_output_file_ : the full path of the Cobol output file
 
 _cobol_output_file_ : An RTC URL repository (like : _https://hub.jazz.net/ccm30_)
+
+_rtc_target_stream_name_ : The name of a target RTC Stream in the RTC repository
+
+_rtc_source_component_name_ : The name of Component if the source RTC Workspace or Stream
+
+_rtc_source_workspace_or_stream_name_ : The name of the source RTC Workspace or Stream.
 
 
