@@ -84,7 +84,7 @@ For building a distribution, the following stages must be followed.
 
 **  Build gradle
 
-4. This steps above will create a _dist_ directory which contains a JTCB-1.0.jar file with a TCB directory.
+4. This steps above will create a _dist_ directory which contains a JTCB.jar file with a TCB directory.
 
 ### Running JTCB
 
