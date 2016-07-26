@@ -66,8 +66,8 @@ So in th JTCB directory you use the following Gradle commands to respectively: c
 ### Building TCB and TypeCobolBuilder
 
 Both TCB and TypeCobolBuilder are build into one VisualStudio 2015 Solution _TypeCobolBuilder.sln_ located in the directory _TypeCobolBuild\TypeCobolBuilder_ of your local clone directory.
-The solution target various configurations(Release, Debug) and various platforms(x86/Win32 and x64). 
-So it is recommanded to build all configurations for all Platforms, as JTCB will match the best Platform for the JDK installed on your machine.
+The solution target various configurations(Release, Debug), various platforms(x86/Win32 and x64) and various Tools (Maven, Gradle). 
+So it is recommanded to build all configurations for all Platforms, as JTCB will match the best Platform for the JDK installed on your machine and the build tool of your choice.
 
 ![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/TypeCobolBuild/images/vs_tcb_solutions.png)
 
