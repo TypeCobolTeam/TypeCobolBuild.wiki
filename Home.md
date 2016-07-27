@@ -71,7 +71,7 @@ So it is recommanded to build all configurations for all Platforms, as JTCB will
 
 ![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/TypeCobolBuild/images/vs_tcb_solutions.png)
 
-**TypeCobol Prerequisites and dependencies**
+**TypeCobol prerequisites and dependencies**
 
 For building the TypeCobolBuilder solution, you will need to pick-up from your TypeCobol distribution two assemblies: **_TypeCobol.exe_** and **_TypeCobolGrammar.dll_**, both must be put in the directory _TypeCobolBuild/TypeCobolBuilder/packages/TypeCobol_ of your local clone repository, like shown in the screenshot below.
 
