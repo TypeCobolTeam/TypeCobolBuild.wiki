@@ -66,13 +66,46 @@ So in th JTCB directory you use the following Gradle commands to respectively: c
 ### Building TCB and TypeCobolBuilder
 
 Both TCB and TypeCobolBuilder are build into one VisualStudio 2015 Solution _TypeCobolBuilder.sln_ located in the directory _TypeCobolBuild\TypeCobolBuilder_ of your local clone directory.
-The solution target various configurations(Release, Debug) and various platforms(x86/Win32 and x64). 
-So it is recommanded to build all configurations for all Platforms, as JTCB will match the best Platform for the JDK installed on your machine.
+The solution target various configurations(Release, Debug), various platforms(x86/Win32 and x64) and various Tools (Maven, Gradle). 
+So it is recommanded to build all configurations for all Platforms, as JTCB will match the best Platform for the JDK installed on your machine and the build tool of your choice.
 
 ![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/TypeCobolBuild/images/vs_tcb_solutions.png)
 
+### Building a distribution
 
+For building a distribution, the following stages must be followed.
+1. Build the entire TypeCobolBuilder solution
 
+2. Goto to the directory  _TypeCobolBuild\JTCB_
 
+3. Run the DOS batch command file Build.bat depending of the the build tool of your choice (Maven or Gradle) execute the following command line.
+
+**  Build maven
+
+**  Build gradle
+
+4. This steps above will create a _dist_ directory which contains a JTCB.jar file with a TCB directory.
+
+### Running JTCB
+
+1. First JTCB needs a connection to a RTC repository.
+
+2. To execute JTCB for generating a COBOL file from a TypeCobol use the following command line.
+
+* java -jar JTCB.jar -i=_type_cobol_input_file_ -o=_cobol_output_file_ -r _rtc_url_repository_ -t _rtc_target_stream_name_ -C _rtc_source_component_name_ -s _rtc_source_workspace_or_stream_name_
+
+**with:**
+
+_type_cobol_input_file_ : full path of the TypeCobol input file
+
+_cobol_output_file_ : the full path of the Cobol output file
+
+_cobol_output_file_ : An RTC URL repository (like : _https://hub.jazz.net/ccm30_)
+
+_rtc_target_stream_name_ : The name of a target RTC Stream in the RTC repository
+
+_rtc_source_component_name_ : The name of Component if the source RTC Workspace or Stream
+
+_rtc_source_workspace_or_stream_name_ : The name of the source RTC Workspace or Stream.
 
 
