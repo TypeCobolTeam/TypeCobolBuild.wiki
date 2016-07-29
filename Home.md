@@ -58,9 +58,10 @@ You use the following Maven commands to respectively: compile, produce a full ja
 **Building with Gradle**
 
 With Gradle there is no prerequisite, it is possible to simply specify a directory of custom RTC jar libraries to includes in the project.
-So in th JTCB directory you use the following Gradle commands to respectively: compile, produce a full jar package.
+So in th JTCB directory you use the following Gradle commands to respectively: compile, compile without tests, produce a full jar package.
 
 * gradle build
+* gradle build -x test
 * gradle dist
 
 ### Building TCB and TypeCobolBuilder
