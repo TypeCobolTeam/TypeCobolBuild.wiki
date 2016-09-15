@@ -28,6 +28,10 @@ You will also need the following prerequisites:
 
 ![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/TypeCobolBuild/images/rtc_libs.png)
 
+**Rational Team Concert SDK 5.0.2**
+- Download the zip file [RTC-SDK-5.0.2.zip] (https://jazz.net/downloads/rational-team-concert/releases/5.0.2/RTC-SDK-5.0.2.zip)
+- Unzip the content of the RTC-SDK-5.0.2.zip file somewhere, and copy the file **com.ibm.team.build.toolkit_3.0.1100.v20140903_0652.jar** in your local clone repository exactly in the directory TypeCobolBuild/JTCB/rtc_libs.
+
 **JDK 1.7**
 - Download and install the Java [JDK 1.7](http://www.oracle.com/technetwork/java/javase/overview/index.html) or later.
 - Set your environment variable JAVA_HOME to the JDK install directory (_for example: set JAVA_HOME=C:\Program Files (x86)\Java\jdk1.7.0_80_).
