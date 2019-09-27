@@ -38,11 +38,11 @@ You will also need the following prerequisites:
 
 **Maven**
 - The project JTCB is buildable using Maven. We use [Maven (version 3.3.9)](https://maven.apache.org/)
-- Add in in your **Path** environment variable the Gradle binary directory (_example: C:\Program Files\apache-maven-3.3.9\bin_).
+- Add in in your **Path** environment variable the Maven binary directory (_example: C:\Program Files\apache-maven-3.3.9\bin_).
 
 **Gradle**
 - The project JTCB is buildable using Gradle. We use [Gradle (version 2.14)](https://gradle.org/)
-- Add in in your **Path** environment variable the Maven binary directory (_example: C:\Program Files\gradle-2.14\bin_).
+- Add in in your **Path** environment variable the Gradle binary directory (_example: C:\Program Files\gradle-2.14\bin_).
 
 ### Building JTCB
 JTCB can be build using [Maven](https://maven.apache.org/) or [Gradle](https://gradle.org/).
